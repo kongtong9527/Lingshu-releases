@@ -1,15 +1,27 @@
 # 灵枢 · Lingshu 安装包
 
+[简体中文](README.md) · [English](README.en.md)
+
 [![Platform](https://img.shields.io/badge/Platform-iOS%2017%2B-lightgrey.svg)](#安装)
 [![Latest release](https://img.shields.io/github/v/release/kongtong9527/Lingshu-releases?display_name=tag&sort=semver)](https://github.com/kongtong9527/Lingshu-releases/releases/latest)
 
-本仓是灵枢 iOS 的**安装包发布页**：只存放 IPA 资产与这份说明，**不包含任何源码**。
+本仓是灵枢 iOS 的**安装包发布页**：只存放 IPA 资产、说明与界面截图，**不包含任何源码**。
+
+<p align="center">
+  <img src="screenshots/01-home.png" width="200" alt="首页">
+  <img src="screenshots/02-discover.png" width="200" alt="发现页">
+  <img src="screenshots/03-detail.png" width="200" alt="详情页">
+  <img src="screenshots/04-preferences.png" width="200" alt="设置">
+</p>
 
 > [!IMPORTANT]
 > - **本仓只有未签名 IPA**：需要你用 AltStore / Sideloadly / ESign 等工具，以自己的 Apple ID 重签后安装。
 > - **不内置任何插件**：首次打开后，在「插件」tab → 右上角「仓库」→「添加官方示例仓库」，或手动添加你信任的插件仓库。
 > - 仅供技术学习；本项目不提供、不托管、不审核、不背书插件与插件读取的站点，使用插件的人自行承担相应责任。
 > - 不提供 OTA、TestFlight、企业签名、自动更新或任何安装支持。
+
+> [!NOTE]
+> 截图为**虚构演示数据**，仅用于展示界面；公开包本身不内置插件，安装后请按下方步骤自行添加。
 
 ## 下载
 
@@ -43,9 +55,10 @@
 
 ## 本仓约定
 
-- **只发布 IPA**：git 树里只有 `README.md`，每个版本的内容全部在 GitHub Releases 的 `.ipa` 资产里；源码不公开。
+- **只发布 IPA**：git 树里只有 `README.md`、`README.en.md` 与 `screenshots/` 下的界面截图；每个版本的内容全部在 GitHub Releases 的 `.ipa` 资产里；源码不公开。
 - **未签名**：包标识为中性的 `com.lingshu.ios`，不含真实团队 ID、描述文件或设备 UDID。
 - **零内置插件**：公开包不携带任何 `.plugin.js`；插件由使用者自行添加。
+- **截图**：只使用虚构演示数据与本地生成的抽象封面，不含真实站点内容或第三方素材。
 - **版本号**：与 App 的 `MARKETING_VERSION` 一致；tag `v<版本>`，资产 `Lingshu-<版本>.ipa`。
 
 ## 相关
