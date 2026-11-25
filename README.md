@@ -9,9 +9,9 @@
 
 <p align="center">
   <img src="screenshots/01-home.png" width="200" alt="首页">
-  <img src="screenshots/02-discover.png" width="200" alt="发现页">
-  <img src="screenshots/03-detail.png" width="200" alt="详情页">
-  <img src="screenshots/04-preferences.png" width="200" alt="设置">
+  <img src="screenshots/04-detail.png" width="200" alt="详情页">
+  <img src="screenshots/05-reader.png" width="200" alt="漫画阅读器">
+  <img src="screenshots/06-player.png" width="200" alt="视频播放器">
 </p>
 
 > [!IMPORTANT]
@@ -28,6 +28,84 @@
 [**最新版本**](https://github.com/kongtong9527/Lingshu-releases/releases/latest)
 
 每个 Release 的资产命名：`Lingshu-<版本>.ipa`，tag 为 `v<版本>`。SHA256 写在对应的 release notes 里。
+
+## 功能
+
+### 自定义首页
+
+首页是跨插件的聚合页，不是固定的信息流：
+
+- 支持多套首页配置，随时切换；重按「首页」tab 可打开配置菜单。
+- 顶部轮播 + 可自由编排的模块流，内置横向海报栏、双排海报墙、列表预览、焦点推荐、人物、继续观看、排行榜等 16 种模块样式。
+- 模块可来自插件声明的列表 / 探索分区 / 搜索词，也可以聚合本机的观看历史；布局改动即时保存。
+
+<p align="center"><img src="screenshots/01-home.png" width="260" alt="自定义首页"></p>
+
+### 插件页与内容源
+
+灵枢不内置内容源，所有站点能力都来自 `.plugin.js`：
+
+- 在「插件」tab 添加插件仓库，即可获得列表、分类、标签索引与搜索入口；支持多仓库、更新提示与仓库缓存。
+- 插件在 JavaScriptCore 沙箱内运行，只通过受控的 `$lib` 接口访问网络、存储与解密能力。
+- 全局搜索 tab 可以跨已装插件检索标题与关键词。
+
+<p align="center"><img src="screenshots/02-plugins.png" width="260" alt="插件页"></p>
+
+### 详情页
+
+- 统一渲染文章、视频、章节、剧集、推荐、标签等混合内容块。
+- 视频详情提供醒目的播放按钮、清晰度与剧集入口；文章详情支持长按选中、文本翻译、收藏与分享。
+- 收藏、观看进度与历史记录都在本机持久化，重新进入可继续。
+
+<p align="center"><img src="screenshots/04-detail.png" width="260" alt="详情页"></p>
+
+### 漫画阅读器
+
+- 连续章节流：读到章末自动衔接下一章，支持章内分页加载与前后向预取。
+- 双指缩放、进度滑块、页码与章节进度胶囊；阅读进度按章按页记录。
+- 阅读页内置图片翻译开关，可把对白即时替换为译文。
+
+<p align="center"><img src="screenshots/05-reader.png" width="260" alt="漫画阅读器"></p>
+
+### 视频播放器
+
+- 支持 HLS 与 MP4，内置播放缓存、清晰度切换、选集、倍速、锁屏与进度恢复。
+- 暂停、退出、切集都会保存播放位置；观看历史与分集进度自动汇总到数据页。
+
+<p align="center"><img src="screenshots/06-player.png" width="260" alt="视频播放器"></p>
+
+### 翻译
+
+- **图片翻译**：在漫画阅读页内识别对白并覆盖译文，检测 / 识别 / 翻译三段管线可分别选择本地模型或云端引擎。
+- **文本翻译**：详情页与阅读器内可切换原文 / 译文，按插件独立开关。
+- 云端 API Key 只保存在系统 Keychain；译文按原文缓存，修改模型或提示词会自动失效。
+
+<p align="center"><img src="screenshots/08-translation.png" width="260" alt="翻译设置"></p>
+
+### 数据、历史与收藏
+
+- 「数据」tab 汇总全部收藏与历史：今天 / 本周 / 本月的记录数、集章数、活跃时间轴、历史观看热力图、本月 TOP3 与类型分布。
+- 收藏与历史是数据页的两个入口；收藏支持文件夹、移动与已读标记，历史按内容聚合剧集 / 章节进度。
+- 可选模块可以按需隐藏，统计只报记录数与活跃度，不虚构观看时长。
+
+<p align="center">
+  <img src="screenshots/03-data.png" width="260" alt="数据页">
+  <img src="screenshots/10-favorites.png" width="260" alt="收藏页">
+</p>
+
+### 备份与同步
+
+- 备份文件为 `.lsbk` 加密容器（AES-256-GCM），可导出到「文件」或通过系统分享面板发送。
+- 备份范围按七类白名单逐项开关：首页配置、插件仓库、已安装插件、收藏、观看历史、设置页设置、插件登录态。
+- 支持 WebDAV 手动同步与多份轮转；恢复前会预校验并事务回滚，插件登录态默认不备份。
+
+<p align="center"><img src="screenshots/09-backup.png" width="260" alt="备份与同步"></p>
+
+### 设置
+
+外观与显示、阅读、播放、翻译、网络与安全、缓存与存储集中在一处；支持跟随系统 / 浅色 / 深色外观与按需清理缓存。
+
+<p align="center"><img src="screenshots/07-settings.png" width="260" alt="设置"></p>
 
 ## 安装
 

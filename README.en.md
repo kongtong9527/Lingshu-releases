@@ -10,9 +10,9 @@ this documentation, and UI screenshots — **no source code**.
 
 <p align="center">
   <img src="screenshots/01-home.png" width="200" alt="Home">
-  <img src="screenshots/02-discover.png" width="200" alt="Discover">
-  <img src="screenshots/03-detail.png" width="200" alt="Detail">
-  <img src="screenshots/04-preferences.png" width="200" alt="Settings">
+  <img src="screenshots/04-detail.png" width="200" alt="Detail">
+  <img src="screenshots/05-reader.png" width="200" alt="Comic reader">
+  <img src="screenshots/06-player.png" width="200" alt="Video player">
 </p>
 
 > [!IMPORTANT]
@@ -31,6 +31,84 @@ this documentation, and UI screenshots — **no source code**.
 
 Each Release asset is named `Lingshu-<version>.ipa` with tag `v<version>`. The SHA256 is listed in the
 corresponding release notes.
+
+## Features
+
+### Custom home
+
+The home tab is a cross-plugin aggregation page, not a fixed feed:
+
+- Multiple home configurations you can switch at any time; long-press the Home tab to open the configuration menu.
+- A carousel plus a freely arranged module stream, with 16 built-in styles: poster rail, double-row poster wall, list previews, focus banner, people row, continue-watching, rankings, and more.
+- Modules can come from plugin-declared lists, explore sections, search terms, or the local watch history. Layout changes are saved immediately.
+
+<p align="center"><img src="screenshots/01-home.png" width="260" alt="Custom home"></p>
+
+### Plugins and content sources
+
+Lingshu ships no content sources; every site capability comes from a `.plugin.js`:
+
+- Add plugin repositories in the Plugins tab to get lists, categories, tag indexes, and search. Multiple repositories, update badges, and repository caching are supported.
+- Plugins run inside a JavaScriptCore sandbox and reach the network, storage, and decryption only through the curated `$lib` API.
+- The global search tab searches titles and keywords across installed plugins.
+
+<p align="center"><img src="screenshots/02-plugins.png" width="260" alt="Plugins"></p>
+
+### Detail page
+
+- Renders mixed content blocks: articles, videos, chapters, episodes, recommendations, and tags.
+- Video details provide a prominent play button, quality and episode entries; article details support long-press selection, text translation, favorites, and sharing.
+- Favorites, playback position, and history are stored locally and restored on the next visit.
+
+<p align="center"><img src="screenshots/04-detail.png" width="260" alt="Detail"></p>
+
+### Comic reader
+
+- Continuous chapter stream: reaching the end of a chapter seamlessly continues into the next one, with in-chapter pagination and forward/backward prefetch.
+- Pinch zoom, progress slider, page count, and chapter progress capsule; reading progress is recorded per chapter and page.
+- An image-translation toggle lives in the reader and can replace dialogue with translated text.
+
+<p align="center"><img src="screenshots/05-reader.png" width="260" alt="Comic reader"></p>
+
+### Video player
+
+- HLS and MP4 playback with a built-in cache, quality switching, episode list, speed control, lock, and resume.
+- Playback position is saved on pause, exit, and episode changes; watch history and per-episode progress roll up into the data page.
+
+<p align="center"><img src="screenshots/06-player.png" width="260" alt="Video player"></p>
+
+### Translation
+
+- **Image translation**: detects and replaces comic dialogue inside the reader; the detection / recognition / translation stages can each use a local model or a cloud engine.
+- **Text translation**: switch between original and translated text on detail pages and in the reader, with a per-plugin master switch.
+- Cloud API keys live only in the system Keychain; translations are cached by source text and invalidated when the model or prompt changes.
+
+<p align="center"><img src="screenshots/08-translation.png" width="260" alt="Translation settings"></p>
+
+### Data, history, and favorites
+
+- The Data tab summarizes all favorites and history: today / this week / this month record counts, chapter badges, activity timeline, watch heatmap, monthly top 3, and content-type distribution.
+- Favorites and history are the two entries on the data page. Favorites support folders, moving, and read marks; history aggregates episode/chapter progress per title.
+- Optional blocks can be hidden. Statistics report record counts and activity only — never invented watch time.
+
+<p align="center">
+  <img src="screenshots/03-data.png" width="260" alt="Data page">
+  <img src="screenshots/10-favorites.png" width="260" alt="Favorites">
+</p>
+
+### Backup and sync
+
+- Backup files are `.lsbk` encrypted containers (AES-256-GCM), exportable to Files or through the system share sheet.
+- Seven whitelisted backup scopes can be toggled individually: home configs, plugin repositories, installed plugins, favorites, watch history, settings, and plugin login state.
+- WebDAV manual sync and multi-file rotation are supported; restore is pre-validated with transactional rollback, and plugin login state is excluded by default.
+
+<p align="center"><img src="screenshots/09-backup.png" width="260" alt="Backup and sync"></p>
+
+### Settings
+
+Appearance, reading, playback, translation, network and security, and cache/storage all live in one place, with system / light / dark appearance and on-demand cache cleanup.
+
+<p align="center"><img src="screenshots/07-settings.png" width="260" alt="Settings"></p>
 
 ## Installation
 
