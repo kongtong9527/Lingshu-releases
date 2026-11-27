@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "latest": {
-    "version": "0.1.423",
+    "version": "0.1.429",
     "build": "1",
-    "publishedAt": "2026-11-27T05:30:56Z",
-    "downloadURL": "https://github.com/kongtong9527/Lingshu-releases/releases/tag/v0.1.423",
-    "notes": "- 新增应用内更新检测与公告：启动时检查新版本，设置 › 关于可手动检查并回看公告；只提示并打开 Release 页，不自动安装\n- 设置页新增「空间占用」分段图（图片 / 视频 / AI 模型 / 翻译等），支持分类清理；主页入口去重\n- 详情页主按钮支持续读 / 续播，自动回到上次阅读的章节或剧集\n- 新增应用图标与主题色切换（多套预设）\n- 统一全 App 雾玻璃表面与系统 sheet 外观，改进首页配置菜单与插件备份\n- 修复横屏返回详情页封面宽度抖动、网站原页 sheet 浅色模式文字不可读等问题"
+    "publishedAt": "2026-11-27T11:49:42Z",
+    "downloadURL": "https://github.com/kongtong9527/Lingshu-releases/releases/tag/v0.1.429",
+    "notes": "- 漫画翻译区域检测模型改为按需下载，同时精简备选图标变体，大幅减小安装包体积\n- 全部本地 AI 模型（检测 / OCR / 翻译）上架 Hugging Face 镜像并设为默认下载源，支持分片下载与校验\n- 设置页「关于」及关于页「检查更新」「公告」新增独立红点提示\n- 修复关于页手动检查更新弹窗自动关闭的问题"
   },
   "announcements": []
 }
