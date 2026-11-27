@@ -29,8 +29,9 @@ this documentation, and UI screenshots — **no source code**.
 
 [**Latest release**](https://github.com/kongtong9527/Lingshu-releases/releases/latest)
 
-Each Release asset is named `Lingshu-<version>.ipa` with tag `v<version>`. The SHA256 is listed in the
-corresponding release notes.
+Each Release asset is named `Lingshu-<version>.ipa` with tag `v<version>`. Release notes list only
+that version's changes; see below for installation. The SHA256 is available in the asset's `digest`
+field (GitHub API).
 
 ## Features
 

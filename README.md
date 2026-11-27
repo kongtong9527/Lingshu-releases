@@ -27,7 +27,8 @@
 
 [**最新版本**](https://github.com/kongtong9527/Lingshu-releases/releases/latest)
 
-每个 Release 的资产命名：`Lingshu-<版本>.ipa`，tag 为 `v<版本>`。SHA256 写在对应的 release notes 里。
+每个 Release 的资产命名：`Lingshu-<版本>.ipa`，tag 为 `v<版本>`。Release 说明只列该版本的更新内容，
+安装步骤见下方；SHA256 见 Release 资产的 `digest` 字段（GitHub API）。
 
 ## 功能
 
