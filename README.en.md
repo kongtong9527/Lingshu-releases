@@ -83,6 +83,8 @@ Lingshu ships no content sources; every site capability comes from a `.plugin.js
 - Develop and debug `.plugin.js` plugins directly inside the app via AI chat, with Markdown rendering, streaming output, collapsible reasoning blocks, and horizontal draft code preview.
 - Supports custom AI providers with `/models` capability sync, model and reasoning-effort switching, and session history with batch management.
 
+<p align="center"><img src="screenshots/11-ai-dev.png" width="260" alt="AI plugin development"></p>
+
 ### Translation
 
 - **Image translation**: detects and replaces comic dialogue inside the reader; the detection / recognition / translation stages can each use a local model or a cloud engine.
