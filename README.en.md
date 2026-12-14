@@ -49,9 +49,9 @@ The home tab is a cross-plugin aggregation page, not a fixed feed:
 
 Lingshu ships no content sources; every site capability comes from a `.plugin.js`:
 
-- Add plugin repositories in the Plugins tab to get lists, categories, tag indexes, and search. Multiple repositories, update badges, and repository caching are supported.
-- Plugins run inside a JavaScriptCore sandbox and reach the network, storage, and decryption only through the curated `$lib` API.
-- The global search tab searches titles and keywords across installed plugins.
+- Add plugin repositories in the Plugins tab to get lists, categories, tag indexes, and search. Includes a dedicated Plugin Manager for repository editing, batch install/uninstall, update badges, and repository caching.
+- Plugins run inside a JavaScriptCore sandbox and reach the network, storage, and decryption only through the curated `$lib` API. Both the in-app verification sheet and original webpage sheet support clearing site cookies in sync with the host CookieJar.
+- The global search tab searches titles and keywords across installed plugins; the filter sheet supports inline search, Pinyin matching, and batched multi-select submission.
 
 <p align="center"><img src="screenshots/02-plugins.png" width="260" alt="Plugins"></p>
 
@@ -78,18 +78,23 @@ Lingshu ships no content sources; every site capability comes from a `.plugin.js
 
 <p align="center"><img src="screenshots/06-player.png" width="260" alt="Video player"></p>
 
+### AI plugin development
+
+- Develop and debug `.plugin.js` plugins directly inside the app via AI chat, with Markdown rendering, streaming output, collapsible reasoning blocks, and horizontal draft code preview.
+- Supports custom AI providers with `/models` capability sync, model and reasoning-effort switching, and session history with batch management.
+
 ### Translation
 
 - **Image translation**: detects and replaces comic dialogue inside the reader; the detection / recognition / translation stages can each use a local model or a cloud engine.
 - **Text translation**: switch between original and translated text on detail pages and in the reader, with a per-plugin master switch.
-- Cloud API keys live only in the system Keychain; translations are cached by source text and invalidated when the model or prompt changes.
+- Cloud translation uses the unified AI providers with selectable models and reasoning effort. API keys live only in the system Keychain; translations are cached by source text and invalidated when the model or prompt changes.
 
 <p align="center"><img src="screenshots/08-translation.png" width="260" alt="Translation settings"></p>
 
 ### Data, history, and favorites
 
 - The Data tab summarizes all favorites and history: today / this week / this month record counts, chapter badges, activity timeline, watch heatmap, monthly top 3, and content-type distribution.
-- Favorites and history are the two entries on the data page. Favorites support folders, moving, and read marks; history aggregates episode/chapter progress per title.
+- Favorites and history are the two entries on the data page. Favorites support folders, moving, read marks, and batch editing; history aggregates episode/chapter progress per title.
 - Optional blocks can be hidden. Statistics report record counts and activity only — never invented watch time.
 
 <p align="center">
@@ -99,15 +104,15 @@ Lingshu ships no content sources; every site capability comes from a `.plugin.js
 
 ### Backup and sync
 
-- Backup files are `.lsbk` encrypted containers (AES-256-GCM), exportable to Files or through the system share sheet.
-- Seven whitelisted backup scopes can be toggled individually: home configs, plugin repositories, installed plugins, favorites, watch history, settings, and plugin login state.
+- Backup files are `.lsbk` encrypted containers (AES-256-GCM), exportable to Files or through the system share sheet; large backups run asynchronously with parse and restore progress.
+- Eight whitelisted backup scopes can be toggled individually: home configs, plugin repositories, installed plugins, favorites, watch history, settings, AI plugin dev data (with granular sub-scopes to keep backups compact), and plugin login state.
 - WebDAV manual sync and multi-file rotation are supported; restore is pre-validated with transactional rollback, and plugin login state is excluded by default.
 
 <p align="center"><img src="screenshots/09-backup.png" width="260" alt="Backup and sync"></p>
 
 ### Settings
 
-Appearance, reading, playback, translation, network and security, and cache/storage all live in one place, with system / light / dark appearance and on-demand cache cleanup.
+Appearance, reading, playback, translation, network and security, and cache/storage all live in one place, with system / light / dark appearance, configurable image reveal animations (including progressive blur-to-sharp), and on-demand cache cleanup.
 
 <p align="center"><img src="screenshots/07-settings.png" width="260" alt="Settings"></p>
 
@@ -141,7 +146,7 @@ malicious code.
 
 ## Repository conventions
 
-- **IPA only**: the git tree contains only `README.md`, `README.en.md`, and the UI screenshots under
+- **IPA only**: the git tree contains only `README.md`, `README.en.md`, `feed.json`, and the UI screenshots under
   `screenshots/`; every version's content lives in the `.ipa` asset on GitHub Releases. Source code is
   not public.
 - **Unsigned**: the bundle id is the neutral `com.lingshu.ios`, with no real team ID, provisioning
