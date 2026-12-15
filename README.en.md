@@ -6,7 +6,7 @@
 
 **A native, fluid, extensible plugin-driven iOS client — Comics · Videos · Articles in one app**
 
-[简体中文](README.md) · [English](README.en.md)
+[简体中文](README.md) · English
 
 [![Platform](https://img.shields.io/badge/Platform-iOS%2017%2B-111216?style=flat-square&logo=apple&logoColor=F59E0B)](#installation--plugins)
 [![Latest release](https://img.shields.io/github/v/release/kongtong9527/Lingshu-releases?display_name=tag&sort=semver&style=flat-square&color=F59E0B&labelColor=111216)](https://github.com/kongtong9527/Lingshu-releases/releases/latest)
