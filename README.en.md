@@ -10,9 +10,6 @@
 
 [![Platform](https://img.shields.io/badge/Platform-iOS%2017%2B-111216?style=flat-square&logo=apple&logoColor=F59E0B)](#installation--plugins)
 [![Latest release](https://img.shields.io/github/v/release/kongtong9527/Lingshu-releases?display_name=tag&sort=semver&style=flat-square&color=F59E0B&labelColor=111216)](https://github.com/kongtong9527/Lingshu-releases/releases/latest)
-[![Free](https://img.shields.io/badge/Price-Free%20Forever-2b2d31?style=flat-square)](#installation--plugins)
-[![Distribution](https://img.shields.io/badge/IPA-Unsigned%20Sideload-2b2d31?style=flat-square)](#installation--plugins)
-[![Telegram](https://img.shields.io/badge/Telegram-Official%20Group-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/+bOS52PuDLp01OWY1)
 
 [Latest Release](https://github.com/kongtong9527/Lingshu-releases/releases/latest) · [Highlights](#highlights) · [Installation](#installation--plugins) · [Community](#community) · [Conventions](#repository-conventions) · [Related Repos](#related-repositories)
 
