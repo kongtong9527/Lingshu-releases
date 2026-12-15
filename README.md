@@ -10,9 +10,6 @@
 
 [![Platform](https://img.shields.io/badge/Platform-iOS%2017%2B-111216?style=flat-square&logo=apple&logoColor=F59E0B)](#安装与添加插件)
 [![Latest release](https://img.shields.io/github/v/release/kongtong9527/Lingshu-releases?display_name=tag&sort=semver&style=flat-square&color=F59E0B&labelColor=111216)](https://github.com/kongtong9527/Lingshu-releases/releases/latest)
-[![Free](https://img.shields.io/badge/价格-永久免费-2b2d31?style=flat-square)](#安装与添加插件)
-[![Distribution](https://img.shields.io/badge/IPA-未签名自签-2b2d31?style=flat-square)](#安装与添加插件)
-[![Telegram](https://img.shields.io/badge/Telegram-官方交流群-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/+bOS52PuDLp01OWY1)
 
 [下载最新版](https://github.com/kongtong9527/Lingshu-releases/releases/latest) · [核心亮点](#核心亮点) · [安装与添加插件](#安装与添加插件) · [反馈与交流](#反馈与交流) · [本仓约定](#本仓约定) · [相关项目](#相关项目)
 
