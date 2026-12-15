@@ -6,7 +6,7 @@
 
 **原生丝滑、高颜值、可自由扩展的 iOS 插件化内容客户端 — 一站看漫画、追视频、刷图文**
 
-[简体中文](README.md) · [English](README.en.md)
+简体中文 · [English](README.en.md)
 
 [![Platform](https://img.shields.io/badge/Platform-iOS%2017%2B-111216?style=flat-square&logo=apple&logoColor=F59E0B)](#安装与添加插件)
 [![Latest release](https://img.shields.io/github/v/release/kongtong9527/Lingshu-releases?display_name=tag&sort=semver&style=flat-square&color=F59E0B&labelColor=111216)](https://github.com/kongtong9527/Lingshu-releases/releases/latest)
