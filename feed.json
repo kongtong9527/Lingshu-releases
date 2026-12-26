@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "latest": {
-    "version": "0.1.576",
+    "version": "0.1.577",
     "build": "1",
-    "publishedAt": "2026-12-24T15:48:36Z",
-    "downloadURL": "https://github.com/kongtong9527/Lingshu-releases/releases/tag/v0.1.576",
-    "notes": "- 播放器画面支持双指缩放：双指捏合放大画面时会以双指所在位置为中心，并可双指拖动画面；缩放后点击底部「还原」按钮恢复原始大小\n- 视频超分辨率开关改为仅对当前播放的视频生效，默认关闭\n- 全局搜索各分区标题右侧显示该插件的结果总数与总页数\n- 修复播放中「画面调整」菜单图标周期性闪动的问题"
+    "publishedAt": "2026-12-26T13:11:03Z",
+    "downloadURL": "https://github.com/kongtong9527/Lingshu-releases/releases/tag/v0.1.577",
+    "notes": "- 修复漫画阅读时图片翻译「提前翻译后几页」和超分「预跑页数」不生效的问题，翻页和跨章阅读更连贯\n- 图片翻译统一使用「提前翻译后几页」设置，移除单独的「云端预跑页数」选项，并在设置页直接可见\n- 取消本地翻译模型「提前翻译后几页」最多 1 页的限制，现在可按需设置更多页数"
   },
   "announcements": []
 }
