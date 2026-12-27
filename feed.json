@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "latest": {
-    "version": "0.1.577",
+    "version": "0.1.578",
     "build": "1",
-    "publishedAt": "2026-12-26T13:11:03Z",
-    "downloadURL": "https://github.com/kongtong9527/Lingshu-releases/releases/tag/v0.1.577",
-    "notes": "- 修复漫画阅读时图片翻译「提前翻译后几页」和超分「预跑页数」不生效的问题，翻页和跨章阅读更连贯\n- 图片翻译统一使用「提前翻译后几页」设置，移除单独的「云端预跑页数」选项，并在设置页直接可见\n- 取消本地翻译模型「提前翻译后几页」最多 1 页的限制，现在可按需设置更多页数"
+    "publishedAt": "2026-12-27T12:50:51Z",
+    "downloadURL": "https://github.com/kongtong9527/Lingshu-releases/releases/tag/v0.1.578",
+    "notes": "- 漫画阅读器新增「AI 智能上色」功能，可为黑白漫画本地上色，支持「标准上色」与「增益上色」两种模型按需下载，并可调节上色强度和自动跳过彩色页"
   },
   "announcements": []
 }
