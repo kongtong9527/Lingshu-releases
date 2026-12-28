@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "latest": {
-    "version": "0.1.578",
+    "version": "0.1.579",
     "build": "1",
-    "publishedAt": "2026-12-27T12:50:51Z",
-    "downloadURL": "https://github.com/kongtong9527/Lingshu-releases/releases/tag/v0.1.578",
-    "notes": "- 漫画阅读器新增「AI 智能上色」功能，可为黑白漫画本地上色，支持「标准上色」与「增益上色」两种模型按需下载，并可调节上色强度和自动跳过彩色页"
+    "publishedAt": "2026-12-28T12:49:17Z",
+    "downloadURL": "https://github.com/kongtong9527/Lingshu-releases/releases/tag/v0.1.579",
+    "notes": "- AI 智能上色新增「自然上色」模式\n- 图片超分辨率新增 Anime4K（2× / 4×）与 Waifu2x（2×）轻量模型，支持按需下载使用\n- 新增「低电量与过热限制」开关（默认关闭），可按需在低电量或设备发热时暂停超分辨率与 AI 上色\n- 设置搜索现已支持查找更多子页面选项，点击结果可直接跳转到对应位置\n- 修复本地模型下载中断后重新下载时报错或闪退的问题"
   },
   "announcements": []
 }
